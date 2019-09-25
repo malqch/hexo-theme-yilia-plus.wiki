@@ -35,11 +35,3 @@ languages - 语言配置目录
 3. 开发 执行npm run dev 此时会用webpack打包，把文件编译到source文件里，但文件不会经过压缩
 
 4. 发布 执行npm run dist 最终确定版本，此时的编译会经过压缩。
-
-
-# My Blog
-  · Site: [https://malqch.github.io](https://malqch.github.io)
-
-  · Features:
-
-   。 Theme: [https://github.com/malqch/hexo-theme-yilia-plus](https://github.com/malqch/hexo-theme-yilia-plus)
